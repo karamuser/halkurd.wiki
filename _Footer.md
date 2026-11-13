@@ -1,2 +1,2 @@
-hi
-this is the home file of the wiki .. go to halkurd wiki in the home folder
+Welcome to Halkurd Linux Wiki!
+Please navigate to the [Halkurd Wiki](halkurd-wiki) page for full documentation.
